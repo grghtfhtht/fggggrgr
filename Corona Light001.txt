@@ -1,0 +1,304 @@
+﻿SCENE LIGHT MANAGER - LIGHT ROLLOUT AUDIT
+Generated: 13.12.2026 16:07:27
+3ds Max version: #(23000, 57, 0, 23, 3, 0, 3201, 2021, ".3 Update ")
+Scene file: C:\Users\Maxim\Desktop\TEST\V0\2EM_(6_3)T07_6_6x9_0_A_V0_B(K_1_7)_5_7_9floor_N7-Tom-4_0S\2EM_(6_3)T07_6_6x9_0_A_V0_B(K_1_7)_5_7_9floor_N7-Tom-4_0S_Vray.max
+Current renderer: V_Ray_5__hotfix_2
+V-Ray version: #("5.00.05", "00001", "3b0b7ce1")
+
+LIGHT NODE
+Name: Corona Light001
+Node class: CoronaLight
+Base object class: CoronaLight
+Base object superclass: light
+Node superclass: light
+
+PROPERTY OWNER COUNT: 12
+
+============================================================
+PROPERTY OWNER 1 | CLASS: CoronaLight
+--- showProperties ---
+  .on : boolean
+  .shape : integer
+  .visibleDirectly : boolean
+  .visibleRefl (visibleInReflections) : boolean
+  .visibleRefr (visibleInRefractions) : boolean
+  .occludeOtherLights : boolean
+  .color (colorDirectInput) : color
+  .intensity : float
+  .colorMode : integer
+  .intensityUnits : integer
+  .blackbodyTemp (colorKevinTemp) : float
+  .excludeList : node array
+  .excludeIncludeMod (excludeIncludeMode) : boolean
+  .targeted : boolean
+  .targetDistance : float
+  .height : worldUnits
+  .width (widthRadius) : worldUnits
+  .directionality : float
+  .segments : integer
+  .iesOn : boolean
+  .iesFile : filename
+  .iesSharpnessFake (iesKeepSharpPatterns) : boolean
+  .gizmoDisplaySize (viewportGizmoSize) : float
+  .texmap (colorTexmap) : texturemap
+  .shadowcatcherIlluminator : boolean
+  .twosidedEmission (emitOnBothSides) : boolean
+  .viewportWireframe : boolean
+  .nondirectionalFake (Keep_the_light_nondirectional_for_direct_rays__fake) : boolean
+  .visibleCaustics (visibleInRefractions) : boolean
+--- getPropNames and readable values ---
+on | VALUE TYPE: BooleanClass | VALUE: true
+shape | VALUE TYPE: Integer | VALUE: 1
+visibleDirectly | VALUE TYPE: BooleanClass | VALUE: true
+visibleRefl | VALUE TYPE: BooleanClass | VALUE: true
+visibleRefr | VALUE TYPE: BooleanClass | VALUE: true
+occludeOtherLights | VALUE TYPE: BooleanClass | VALUE: true
+color | VALUE TYPE: Color | VALUE: 255.0, 255.0, 255.0
+intensity | VALUE TYPE: Float | VALUE: %.9g
+colorMode | VALUE TYPE: Integer | VALUE: 0
+intensityUnits | VALUE TYPE: Integer | VALUE: 0
+blackbodyTemp | VALUE TYPE: Float | VALUE: %.9g
+excludeList | VALUE TYPE: ArrayParameter | VALUE: #()
+excludeIncludeMod | VALUE TYPE: BooleanClass | VALUE: false
+targeted | VALUE TYPE: BooleanClass | VALUE: false
+targetDistance | VALUE TYPE: UndefinedClass | VALUE: <undefined>
+height | VALUE TYPE: Float | VALUE: %.9g
+width | VALUE TYPE: Float | VALUE: %.9g
+directionality | VALUE TYPE: Float | VALUE: %.9g
+segments | VALUE TYPE: Integer | VALUE: 16
+iesOn | VALUE TYPE: BooleanClass | VALUE: true
+iesFile | VALUE TYPE: String | VALUE: 
+iesSharpnessFake | VALUE TYPE: BooleanClass | VALUE: true
+gizmoDisplaySize | VALUE TYPE: Float | VALUE: %.9g
+texmap | VALUE TYPE: UndefinedClass | VALUE: <undefined>
+shadowcatcherIlluminator | VALUE TYPE: BooleanClass | VALUE: false
+twosidedEmission | VALUE TYPE: BooleanClass | VALUE: false
+viewportWireframe | VALUE TYPE: BooleanClass | VALUE: false
+nondirectionalFake | VALUE TYPE: BooleanClass | VALUE: true
+visibleCaustics | VALUE TYPE: BooleanClass | VALUE: true
+
+============================================================
+PROPERTY OWNER 2 | CLASS: CoronaLight
+--- showProperties ---
+  .on : boolean
+  .shape : integer
+  .visibleDirectly : boolean
+  .visibleRefl (visibleInReflections) : boolean
+  .visibleRefr (visibleInRefractions) : boolean
+  .occludeOtherLights : boolean
+  .color (colorDirectInput) : color
+  .intensity : float
+  .colorMode : integer
+  .intensityUnits : integer
+  .blackbodyTemp (colorKevinTemp) : float
+  .excludeList : node array
+  .excludeIncludeMod (excludeIncludeMode) : boolean
+  .targeted : boolean
+  .targetDistance : float
+  .height : worldUnits
+  .width (widthRadius) : worldUnits
+  .directionality : float
+  .segments : integer
+  .iesOn : boolean
+  .iesFile : filename
+  .iesSharpnessFake (iesKeepSharpPatterns) : boolean
+  .gizmoDisplaySize (viewportGizmoSize) : float
+  .texmap (colorTexmap) : texturemap
+  .shadowcatcherIlluminator : boolean
+  .twosidedEmission (emitOnBothSides) : boolean
+  .viewportWireframe : boolean
+  .nondirectionalFake (Keep_the_light_nondirectional_for_direct_rays__fake) : boolean
+  .visibleCaustics (visibleInRefractions) : boolean
+--- getPropNames and readable values ---
+on | VALUE TYPE: BooleanClass | VALUE: true
+shape | VALUE TYPE: Integer | VALUE: 1
+visibleDirectly | VALUE TYPE: BooleanClass | VALUE: true
+visibleRefl | VALUE TYPE: BooleanClass | VALUE: true
+visibleRefr | VALUE TYPE: BooleanClass | VALUE: true
+occludeOtherLights | VALUE TYPE: BooleanClass | VALUE: true
+color | VALUE TYPE: Color | VALUE: 255.0, 255.0, 255.0
+intensity | VALUE TYPE: Float | VALUE: %.9g
+colorMode | VALUE TYPE: Integer | VALUE: 0
+intensityUnits | VALUE TYPE: Integer | VALUE: 0
+blackbodyTemp | VALUE TYPE: Float | VALUE: %.9g
+excludeList | VALUE TYPE: ArrayParameter | VALUE: #()
+excludeIncludeMod | VALUE TYPE: BooleanClass | VALUE: false
+targeted | VALUE TYPE: BooleanClass | VALUE: false
+targetDistance | VALUE TYPE: Float | VALUE: %.9g
+height | VALUE TYPE: Float | VALUE: %.9g
+width | VALUE TYPE: Float | VALUE: %.9g
+directionality | VALUE TYPE: Float | VALUE: %.9g
+segments | VALUE TYPE: Integer | VALUE: 16
+iesOn | VALUE TYPE: BooleanClass | VALUE: true
+iesFile | VALUE TYPE: String | VALUE: 
+iesSharpnessFake | VALUE TYPE: BooleanClass | VALUE: true
+gizmoDisplaySize | VALUE TYPE: Float | VALUE: %.9g
+texmap | VALUE TYPE: UndefinedClass | VALUE: <undefined>
+shadowcatcherIlluminator | VALUE TYPE: BooleanClass | VALUE: false
+twosidedEmission | VALUE TYPE: BooleanClass | VALUE: false
+viewportWireframe | VALUE TYPE: BooleanClass | VALUE: false
+nondirectionalFake | VALUE TYPE: BooleanClass | VALUE: true
+visibleCaustics | VALUE TYPE: BooleanClass | VALUE: true
+
+============================================================
+PROPERTY OWNER 3 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:IAssembly>
+--- getPropNames and readable values ---
+assemblyMember | VALUE TYPE: BooleanClass | VALUE: false
+assemblyHead | VALUE TYPE: BooleanClass | VALUE: false
+assemblyMemberOpen | VALUE TYPE: BooleanClass | VALUE: false
+assemblyHeadOpen | VALUE TYPE: BooleanClass | VALUE: false
+assemblyBBoxDisplay | VALUE TYPE: BooleanClass | VALUE: true
+
+============================================================
+PROPERTY OWNER 4 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INodeGIProperties>
+--- getPropNames and readable values ---
+isGIExcluded | VALUE TYPE: BooleanClass | VALUE: false
+isGIOccluder | VALUE TYPE: BooleanClass | VALUE: true
+isGIReceiver | VALUE TYPE: BooleanClass | VALUE: true
+isGIDiffuse | VALUE TYPE: BooleanClass | VALUE: true
+isGISpecular | VALUE TYPE: BooleanClass | VALUE: true
+GIUseGlobalMeshing | VALUE TYPE: BooleanClass | VALUE: true
+GIMeshingEnabled | VALUE TYPE: BooleanClass | VALUE: true
+nbGIRefineSteps | VALUE TYPE: Integer | VALUE: 0
+nbGIRefineStepsDone | VALUE TYPE: Integer | VALUE: 0
+GIMeshSize | VALUE TYPE: Float | VALUE: %.9g
+isGIExcludedFromRegather | VALUE TYPE: BooleanClass | VALUE: false
+storeIllumToMesh | VALUE TYPE: BooleanClass | VALUE: false
+GIByLayer | VALUE TYPE: BooleanClass | VALUE: false
+GIRayMult | VALUE TYPE: Float | VALUE: %.9g
+GIUseAdaptiveSubdivision | VALUE TYPE: BooleanClass | VALUE: true
+GIMinMeshSize | VALUE TYPE: Float | VALUE: %.9g
+GIInitialMeshSize | VALUE TYPE: Float | VALUE: %.9g
+GIContrastThreshold | VALUE TYPE: Float | VALUE: %.9g
+
+============================================================
+PROPERTY OWNER 5 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INode>
+--- getPropNames and readable values ---
+boneEnable | VALUE TYPE: BooleanClass | VALUE: false
+posTaskWeight | VALUE TYPE: Float | VALUE: %.9g
+rotTaskWeight | VALUE TYPE: Float | VALUE: %.9g
+boneAutoAlign | VALUE TYPE: BooleanClass | VALUE: true
+boneFreezeLength | VALUE TYPE: BooleanClass | VALUE: true
+boneScaleType | VALUE TYPE: Name | VALUE: scale
+stretchTM | VALUE TYPE: Matrix3 | VALUE: (matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])
+boneAxis | VALUE TYPE: Name | VALUE: x
+boneAxisFlip | VALUE TYPE: BooleanClass | VALUE: false
+primaryVisibility | VALUE TYPE: BooleanClass | VALUE: true
+secondaryVisibility | VALUE TYPE: BooleanClass | VALUE: true
+ApplyAtmospherics | VALUE TYPE: BooleanClass | VALUE: true
+vertexColorType | VALUE TYPE: Name | VALUE: color
+showVertexColors | VALUE TYPE: Integer | VALUE: 0
+shadeVertexColors | VALUE TYPE: Integer | VALUE: 0
+vertexColorMapChannel | VALUE TYPE: Integer | VALUE: 1
+handle | VALUE TYPE: Integer | VALUE: 961
+isSceneXRefNode | VALUE TYPE: BooleanClass | VALUE: false
+posInParent | VALUE TYPE: Point3 | VALUE: 675.474, 492.078, 0.0
+rotInParent | VALUE TYPE: Point3 | VALUE: 0.0, 0.0, 0.0
+scaleInParent | VALUE TYPE: Point3 | VALUE: 1.0, 1.0, 1.0
+scaleOrientInParent | VALUE TYPE: Quat | VALUE: (quat 0 0 0 1)
+wasLoadedByLastMerge | VALUE TYPE: BooleanClass | VALUE: false
+OverrideMaterialEnabled | VALUE TYPE: BooleanClass | VALUE: true
+
+============================================================
+PROPERTY OWNER 6 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INodeLayerProperties>
+--- getPropNames and readable values ---
+layer | VALUE TYPE: MixinInterface | VALUE: <MixinInterface:LayerProperties>
+displayByLayer | VALUE TYPE: BooleanClass | VALUE: false
+renderByLayer | VALUE TYPE: BooleanClass | VALUE: false
+motionByLayer | VALUE TYPE: BooleanClass | VALUE: false
+colorByLayer | VALUE TYPE: BooleanClass | VALUE: false
+globalIlluminationByLayer | VALUE TYPE: BooleanClass | VALUE: false
+
+============================================================
+PROPERTY OWNER 7 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INodeBakeProperties>
+--- getPropNames and readable values ---
+bakeEnabled | VALUE TYPE: BooleanClass | VALUE: true
+bakeChannel | VALUE TYPE: Integer | VALUE: 3
+nDilations | VALUE TYPE: Integer | VALUE: 2
+flags | VALUE TYPE: Integer | VALUE: 0
+surfaceArea | VALUE TYPE: Float | VALUE: %.9g
+areaScale | VALUE TYPE: Float | VALUE: %.9g
+activeOriginX | VALUE TYPE: Float | VALUE: %.9g
+activeOriginY | VALUE TYPE: Float | VALUE: %.9g
+activeWidth | VALUE TYPE: Float | VALUE: %.9g
+activeHeight | VALUE TYPE: Float | VALUE: %.9g
+
+============================================================
+PROPERTY OWNER 8 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:SkinPose>
+--- getPropNames and readable values ---
+skinPos | VALUE TYPE: Point3 | VALUE: 0.0, 0.0, 0.0
+skinRot | VALUE TYPE: Point3 | VALUE: 0.0, 0.0, 0.0
+skinScale | VALUE TYPE: Point3 | VALUE: 1.0, 1.0, 1.0
+skinScaleOrient | VALUE TYPE: Quat | VALUE: (quat 0 0 0 1)
+skinPosEnabled | VALUE TYPE: BooleanClass | VALUE: true
+skinRotEnabled | VALUE TYPE: BooleanClass | VALUE: true
+skinScaleEnabled | VALUE TYPE: BooleanClass | VALUE: true
+SkinPoseMode | VALUE TYPE: BooleanClass | VALUE: false
+
+============================================================
+PROPERTY OWNER 9 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INodeExposureR>
+--- getPropNames and readable values ---
+(no properties returned by getPropNames)
+
+============================================================
+PROPERTY OWNER 10 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INodeBakeProjProperties>
+--- getPropNames and readable values ---
+enabled | VALUE TYPE: BooleanClass | VALUE: false
+ProjectionMod | VALUE TYPE: UndefinedClass | VALUE: <undefined>
+projectionModTarget | VALUE TYPE: UndefinedClass | VALUE: <undefined>
+cropAlpha | VALUE TYPE: BooleanClass | VALUE: false
+projSpace | VALUE TYPE: Name | VALUE: Raytrace
+normalSpace | VALUE TYPE: Name | VALUE: tangent
+tangentYDir | VALUE TYPE: Name | VALUE: Y_Down
+tangentXDir | VALUE TYPE: Name | VALUE: X_Right
+useCage | VALUE TYPE: BooleanClass | VALUE: true
+rayOffset | VALUE TYPE: Float | VALUE: %.9g
+hitResolveMode | VALUE TYPE: Name | VALUE: furthest
+hitMatchMtlID | VALUE TYPE: BooleanClass | VALUE: false
+hitWorkingModel | VALUE TYPE: BooleanClass | VALUE: false
+warnRayMiss | VALUE TYPE: BooleanClass | VALUE: true
+rayMissColor | VALUE TYPE: Color | VALUE: 255.0, 0.0, 0.0
+heightMapMin | VALUE TYPE: Float | VALUE: %.9g
+heightMapMax | VALUE TYPE: Float | VALUE: %.9g
+heightBufMin | VALUE TYPE: Float | VALUE: %.9g
+heightBufMax | VALUE TYPE: Float | VALUE: %.9g
+BakeObjectLevel | VALUE TYPE: BooleanClass | VALUE: true
+BakeSubObjLevels | VALUE TYPE: BooleanClass | VALUE: true
+useObjectBakeForMtl | VALUE TYPE: BooleanClass | VALUE: true
+proportionalOutput | VALUE TYPE: BooleanClass | VALUE: false
+subObjBakeChannel | VALUE TYPE: Integer | VALUE: 4
+
+============================================================
+PROPERTY OWNER 11 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INodeDisplayProperties>
+--- getPropNames and readable values ---
+NeverDegrade | VALUE TYPE: BooleanClass | VALUE: false
+
+============================================================
+PROPERTY OWNER 12 | CLASS: MixinInterface
+--- showProperties ---
+showProperties failed: -- No ""showProperties"" function for <MixinInterface:INodeShadingProperties>
+--- getPropNames and readable values ---
+ViewportShadowCasting | VALUE TYPE: BooleanClass | VALUE: false
+ViewportIllumination | VALUE TYPE: BooleanClass | VALUE: true
+LockedViewportIllumination | VALUE TYPE: BooleanClass | VALUE: false
+
+
+END OF LIGHT REPORT
